@@ -1,0 +1,31 @@
+/* Self-hosted fonts (SIL Open Font License) */
+@font-face {
+  font-family: "Syne";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/syne-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nunito";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/fonts/nunito-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nunito";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/nunito-700.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lexend";
+  font-weight: 200;
+  font-display: swap;
+  src: url("../assets/fonts/lexend-200.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Lexend";
+  font-weight: 300;
+  font-display: swap;
+  src: url("../assets/fonts/lexend-300.woff2") format("woff2");
+}

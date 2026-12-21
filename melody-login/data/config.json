@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Melody – Login",
+    "designSize": {
+      "width": 1440,
+      "height": 1024
+    }
+  },
+  "content": {
+    "brand": "Melody",
+    "nav": {
+      "home": "Home",
+      "premium": "Premium",
+      "support": "Support",
+      "installApp": "Install App",
+      "signUp": "Sign up",
+      "logIn": "Log in"
+    },
+    "card": {
+      "title": "Login",
+      "subtitle": "Welcome back",
+      "usernamePlaceholder": "User Name",
+      "passwordPlaceholder": "Password",
+      "rememberMe": "Remember me",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Signup"
+    },
+    "messages": {
+      "usernameRequired": "Please enter your user name.",
+      "passwordRequired": "Please enter your password.",
+      "signingIn": "Signing in…",
+      "success": "Welcome back! (demo – connect your own API in js/main.js)"
+    }
+  },
+  "theme": {
+    "cssVars": {
+      "--c-text": "#ffffff",
+      "--c-placeholder": "rgba(255, 255, 255, 0.48)",
+      "--c-card-bg-top": "rgba(12, 36, 62, 0.76)",
+      "--c-card-bg-bottom": "rgba(5, 22, 38, 0.84)",
+      "--c-card-border": "rgba(150, 180, 255, 0.30)",
+      "--c-field-border": "rgba(255, 255, 255, 0.38)",
+      "--c-pill-light": "rgba(152, 134, 238, 0.74)",
+      "--c-pill-dark": "rgba(88, 76, 226, 0.78)"
+    }
+  },
+  "background": {
+    "video": "assets/video/bg.mp4",
+    "playbackRate": 1,
+    "edgeFeather": 110
+  }
+}
